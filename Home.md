@@ -4,5 +4,5 @@ Welcome to the swerve-base Wiki. Here I will explain:
 
 2. An explanation of the bd_utils directory, which includes some custom classes and systems that the team would have highly enjoyed last year. Moreover, an explanation of how they work so they are easily editable in the future.
 
-Authors of the code are **Aidan** and **Dave**
+Authors of the code are **Aidan** and **Dave**    
 Author of this wiki is **Dave**
