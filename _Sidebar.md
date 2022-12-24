@@ -11,7 +11,7 @@
 
 ## BotDog Utils
 - [x] [**TalonFXW**][talonfxw]
-- [ ] [**ControllerAIO**][contaio]
+- [x] [**ControllerAIO**][contaio]
     - [ ] [**JoystickAxisAIO**][joyaio]
     - [ ] [**ToggleBooleanSupplier**][boolsuppl]
 - [ ] [**JoyRumbler**][rumblee]
