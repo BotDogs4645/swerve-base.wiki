@@ -13,7 +13,7 @@
 - [x] [**TalonFXW**][talonfxw]
 - [x] [**ControllerAIO**][contaio]
     - [x] [**JoystickAxisAIO**][joyaio]
-    - [ ] [**ToggleBooleanSupplier**][boolsuppl]
+    - [x] [**ToggleBooleanSupplier**][boolsuppl]
 - [ ] [**JoyRumbler**][rumblee]
 - [ ] [**DriverProfiles**][driverprofs]
 - [ ] [**BDUpdatable and BDManager**][bdupdatemanager]
