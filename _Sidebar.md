@@ -14,7 +14,7 @@
 - [x] [**ControllerAIO**][contaio]
     - [x] [**JoystickAxisAIO**][joyaio]
     - [x] [**ToggleBooleanSupplier**][boolsuppl]
-- [ ] [**JoyRumbler**][rumblee]
+- [x] [**JoyRumbler**][rumblee]
 - [ ] [**DriverProfiles**][driverprofs]
 - [ ] [**BDUpdatable and BDManager**][bdupdatemanager]
 
