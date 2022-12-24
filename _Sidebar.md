@@ -10,7 +10,7 @@
 - [ ] [**Swerve-specific Commands**][coolcommands]    
 
 ## BotDog Utils
-- [ ] [**TalonFXW**][talonfxw]
+- [x] [**TalonFXW**][talonfxw]
 - [ ] [**ControllerAIO**][contaio]
     - [ ] [**JoystickAxisAIO**][joyaio]
     - [ ] [**ToggleBooleanSupplier**][boolsuppl]
