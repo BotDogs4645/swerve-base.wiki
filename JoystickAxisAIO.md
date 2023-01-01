@@ -3,7 +3,7 @@
 A custom take on taking values from an axis. I have added a few features to the class to make it a bit more useful in pretty much every scenario.
 
 ### How do I use it?
-Use the new ```getAxis(JoystickAxisID id)``` method that stems from ControllerAIO. You can use any one of the axises present in the JoystickAxisID enum. Very similar to the way to get Joystick buttons. These enums are universal, and can be used on any controller.
+Use the new ```getAxis(JoystickAxisID id)``` method that stems from ControllerAIO. You can use any one of the axises present in the JoystickAxisID enum. Very similar to the way to get Joystick buttons. These enums are universal, and can be used on any controller.    
 ![image](https://user-images.githubusercontent.com/93739747/209422239-05834d73-fbf7-4e66-9a25-7c4c0e6d37c1.png)    
 ___
 ### Constructors
