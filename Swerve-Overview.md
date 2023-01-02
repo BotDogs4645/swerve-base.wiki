@@ -3,10 +3,10 @@
 Swerve Drive is a ``holonomic`` drivetrain type in which all drive wheels are independently driven and steered. It allows the robot to move in any direction and independently translate its chassis orientation.
 ___
 #### Pros of Swerve
-* **Agility**: It has the ability to move in any 2d vector. This means it can translate in ANY direction. While translating, it can also spin freely.
+* **Agility**: It has the ability to move in any 2d vector. This means it can translate in ANY direction. While translating, it can also rotate freely.
 * **Traction**: Has the ability to use high traction wheels without drawbacks.
 * **Stealth**: The intent of a driver using swerve can't be known because of how fast it can switch directions.
-* **Flexibility**: Different optinos and customizations are possible with Swerve.
+* **Flexibility**: Different options and customizations are possible with Swerve.
 * **Servicability**: Taking modules and replacing them can take < 5 minutes if practiced.
 
 #### Cons of Swerve
